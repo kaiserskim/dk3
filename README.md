@@ -4,12 +4,17 @@ The website for **DK3 Cattle Co.**, the Jacobs family's ranch in Osage County, K
 
 It's a simple one-page site: plain HTML, CSS and a little JavaScript, with no build step. It has these sections:
 
-- **Hero**: the leather DK3 logo over the family sunset photo
+- **Header**: clear over the hero photo and frosted once you scroll. A **What We Offer** dropdown links to Ranch Services, Freezer Beef and Hay for Sale. On phones it becomes a full-screen menu.
+- **Hero**: a full-screen family sunset photo with the leather DK3 logo, plus Request Service and Call Us buttons
+- **Ticker**: a scrolling band of services, separated by the DK3 brand
 - **Services**: Cattle Work, Horse Work, and Hay & Pasture
 - **Beef**: whole, half and quarter freezer beef (call for current pricing)
 - **Hay for Sale**: round and small square bales (call for current pricing)
-- **About Us**: the Jacobs family, with the ranch gate photo and the fall photo
-- **Contact**: a service-area map, contact details, social links, and a request form that emails you
+- **About Us**: the Jacobs family, what "DK3" stands for, and family photos
+- **Contact**: call, email and Facebook links, a service-area map, and a request form that emails you
+- **Phone call bar**: on phones, Call and Request Service buttons stay at the bottom of the screen while you scroll
+
+Sections fade in as you scroll. Visitors whose device is set to reduce motion get a still version.
 
 ## Files
 
