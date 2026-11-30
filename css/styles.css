@@ -207,6 +207,13 @@ a:hover { color: var(--leather-700); }
 }
 .btn-ghost:hover { background: rgba(246, 234, 216, .12); color: var(--cream); border-color: var(--cream); }
 
+.btn-outline {
+  background: transparent;
+  color: var(--leather-800);
+  border-color: var(--leather-700);
+}
+.btn-outline:hover { background: var(--leather-800); color: var(--cream); }
+
 .btn-sm { min-height: 40px; padding: .55rem 1.1rem; font-size: .8rem; }
 .btn-block { width: 100%; }
 .btn .icon { width: 1.05em; height: 1.05em; }
@@ -491,6 +498,42 @@ a:hover { color: var(--leather-700); }
 }
 .services-note a { font-weight: 700; }
 
+/* ---------- Beef ---------- */
+.beef-grid { display: grid; gap: 1.5rem; }
+@media (min-width: 760px) {
+  .beef-grid { grid-template-columns: repeat(3, 1fr); gap: 1.75rem; }
+}
+.beef-card { padding: 2.25rem 1.75rem 1.75rem; text-align: center; }
+.beef-card p { margin: 0; color: var(--ink-muted); }
+.beef-share {
+  width: 76px; height: 76px;
+  margin: 0 auto 1.1rem;
+  padding: 6px;
+  border-radius: 50%;
+  background: var(--leather-800);
+  box-shadow: 0 0 0 4px var(--card), 0 0 0 6px var(--tan-400);
+}
+.beef-share circle:first-child { fill: none; stroke: var(--tan-400); stroke-width: 2.5; stroke-dasharray: 3 2.5; }
+.beef-share .fill { fill: var(--tan-400); }
+
+.pricing-callout {
+  position: relative;
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  margin-top: 2rem;
+  padding: 1.75rem 2rem;
+  background: rgba(255, 250, 242, .7);
+  border: 2px dashed rgba(124, 68, 35, .35);
+  border-radius: var(--radius);
+}
+.pricing-callout p { margin: 0; font-size: 1.08rem; }
+.pricing-callout strong { color: var(--leather-800); }
+@media (min-width: 900px) {
+  .pricing-callout { grid-template-columns: 1fr auto; gap: 2rem; }
+}
+.pricing-actions { display: flex; flex-wrap: wrap; gap: .75rem; }
+
 /* ---------- Hay for sale ---------- */
 .section-leather { position: relative; }
 .section-leather::before,
@@ -526,6 +569,9 @@ a:hover { color: var(--leather-700); }
 
 .price-tag {
   position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
   padding: 1.75rem 1.5rem 1.5rem;
   text-align: center;
   background: rgba(246, 234, 216, .06);
@@ -550,9 +596,10 @@ a:hover { color: var(--leather-700); }
 .price { margin: 0; }
 .price-amount {
   display: block;
+  margin-bottom: .35rem;
   font-family: var(--font-display);
-  font-size: 2.6rem;
-  line-height: 1.1;
+  font-size: clamp(1.45rem, 2.3vw, 1.8rem);
+  line-height: 1.15;
   color: var(--tan-400);
 }
 .price-unit { font-size: .95rem; color: var(--cream-muted); }

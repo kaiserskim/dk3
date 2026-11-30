@@ -6,7 +6,8 @@ It's a simple one-page site: plain HTML, CSS and a little JavaScript, with no bu
 
 - **Hero**: the leather DK3 logo over the family sunset photo
 - **Services**: Cattle Work, Horse Work, and Hay & Pasture
-- **Hay for Sale**: round and small square bales, with prices
+- **Beef**: whole, half and quarter freezer beef (call for current pricing)
+- **Hay for Sale**: round and small square bales (call for current pricing)
 - **About Us**: the Jacobs family, with the ranch gate photo and the fall photo
 - **Contact**: a service-area map, contact details, social links, and a request form that emails you
 
@@ -19,34 +20,31 @@ js/main.js        Mobile menu and the contact form
 images/           Logo, DK3 brand, family photos, icons for browser tabs and phones
 ```
 
-## Before going live: replace the placeholders
+## Contact details
 
-Open `index.html` and use your editor's find-and-replace for each of these:
+These all live in `index.html`. Use find-and-replace if any of them change:
 
-| Find | Replace with | Where it appears |
-|---|---|---|
-| `dk3cattleco@example.com` | Your real email | Contact form, contact card, Google business info |
-| `(785) 555-0123` and `+17855550123` and `+1-785-555-0123` | Your phone number | Contact card (tap-to-call), Google business info. To leave the phone off the site, delete the phone `<li>` in the contact card. |
-| `https://www.facebook.com/your-page-name` | Your Facebook page address | Contact card, footer, Google business info |
-| `https://www.instagram.com/your-account-name` | Your Instagram address | Contact card, footer. If you don't use Instagram, delete those two links. |
-| `$XX` | Your hay prices | The two price tags in the Hay for Sale section |
+| Detail | Current value |
+|---|---|
+| Email (contact card, contact form, Google business info) | `dk3cattleco2015@gmail.com` |
+| Phone (contact card, Beef and Hay call buttons, Google business info) | `(785) 221-8778`, also written as `+17852218778` and `+1-785-221-8778` |
+| Facebook (contact card, footer, Google business info) | `https://www.facebook.com/profile.php?id=61596343637200` |
 
-### Turning on the contact form
+Beef and hay have no listed prices, because they follow the market and the season. Visitors are asked to call or message for current pricing.
 
-The form uses [FormSubmit](https://formsubmit.co), a free service, to email requests to you. You don't need an account.
+### Activating the contact form (one time)
 
-1. Replace `dk3cattleco@example.com` in the form's `action="https://formsubmit.co/..."` line with your email. (The find-and-replace above takes care of this.)
-2. Publish the site, then send yourself a test request from the live page.
-3. FormSubmit emails you a one-time **activation link**. Click it, and from then on every request arrives in your inbox.
+The form uses [FormSubmit](https://formsubmit.co), a free service, to email requests to `dk3cattleco2015@gmail.com`. You don't need an account.
 
-Until a real email is set, the form politely tells visitors it isn't connected yet and doesn't send anything.
+1. Send yourself a test request from the live site.
+2. FormSubmit emails dk3cattleco2015@gmail.com an **activation link**. Check the spam folder if you don't see it.
+3. Click the link. From then on every request arrives in the inbox, including that first test.
 
 ## Publishing for free with GitHub Pages
 
-1. Merge this work into the `main` branch.
-2. On GitHub, go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**, then pick `main` and `/ (root)`, and click **Save**.
-4. After a minute or two the site is live at **https://kaiserskim.github.io/dk3/**.
+1. On GitHub, go to **Settings → Pages**.
+2. Under **Build and deployment**, choose **Deploy from a branch**, then pick `main` and `/ (root)`, and click **Save**.
+3. After a minute or two the site is live at **https://kaiserskim.github.io/dk3/**.
 
 ### Using your own domain (optional)
 
