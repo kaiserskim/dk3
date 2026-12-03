@@ -45,15 +45,11 @@ The form uses [FormSubmit](https://formsubmit.co), a free service, to email requ
 2. FormSubmit emails dk3cattleco2015@gmail.com an **activation link**. Check the spam folder if you don't see it.
 3. Click the link. From then on every request arrives in the inbox, including that first test.
 
-## Publishing for free with GitHub Pages
+## Hosting
 
-1. On GitHub, go to **Settings → Pages**.
-2. Under **Build and deployment**, choose **Deploy from a branch**, then pick `main` and `/ (root)`, and click **Save**.
-3. After a minute or two the site is live at **https://kaiserskim.github.io/dk3/**.
+The site lives at **https://dk3cattle.co**, hosted free on **Cloudflare Pages**. The domain is registered at Namecheap, with its DNS on Cloudflare. Every change saved to the `main` branch on GitHub republishes the site automatically within about a minute.
 
-### Using your own domain (optional)
-
-If you buy a domain such as `dk3cattleco.com`, add it under **Settings → Pages → Custom domain**. Then, in `index.html`, replace every `https://kaiserskim.github.io/dk3/` with your new address. It appears in the sharing preview tags and the Google business info near the top of the file.
+The full setup steps are in [DEPLOY.md](DEPLOY.md).
 
 ## Previewing on your computer
 
@@ -67,6 +63,6 @@ Then visit http://localhost:8000.
 
 ## Credits
 
-- Fonts: [Ultra](https://fonts.google.com/specimen/Ultra) and [Bitter](https://fonts.google.com/specimen/Bitter) from Google Fonts (SIL Open Font License)
+- Fonts: [Ultra](https://fonts.google.com/specimen/Ultra) and [DM Sans](https://fonts.google.com/specimen/DM+Sans) from Google Fonts (SIL Open Font License)
 - Icons: [Font Awesome Free](https://fontawesome.com) (CC BY 4.0)
 - Photos and logos: © DK3 Cattle Co. / the Jacobs family
